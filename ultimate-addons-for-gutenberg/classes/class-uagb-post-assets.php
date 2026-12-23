@@ -829,7 +829,7 @@ class UAGB_Post_Assets {
 
 		$meta_array = array(
 			'css'                => wp_slash( $this->stylesheet ),
-			'js'                 => $this->script,
+			'js'                 => wp_slash( $this->script ),
 			'current_block_list' => $this->current_block_list,
 			'uag_flag'           => $this->uag_flag,
 			'uag_version'        => UAGB_ASSET_VER,
